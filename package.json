@@ -1,0 +1,12 @@
+{
+  "name": "com.lamhd.thumbnailspreview",
+  "version": "1.0.0",
+  "displayName": "Thumbnails Preview",
+  "description": "A performance-optimized Unity utility to render lively previews of Particle Systems directly over their thumbnails in the Project Window, inspired by akof1314/UnityParticleSystemPreview.",
+  "unity": "2021.3",
+  "dependencies": {},
+  "keywords": ["vfx", "particle system", "preview", "editor"],
+  "author": {
+    "name": "LamHD"
+  }
+}
