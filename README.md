@@ -12,7 +12,14 @@ This package was inspired by and developed as a Project Window alternative to th
 - **Highly Performant:** Uses Unity's built-in `PreviewRenderUtility` cleanly, efficiently discarding utility references upon mouse exit.
 
 ## Installation
-Add the package to your project via the Unity Package Manager (Add package from git URL) with this repository's address:
-```
-https://github.com/your-username/ThumbnailsPreview.git
+
+### Via Git URL (Unity Package Manager)
+1. Open **Window → Package Manager**
+2. Click **+ → Add package from git URL...**
+3. Enter: `https://github.com/Unity-Base-Project/Thumbnails-Preview.git`
+
+### Via manifest.json
+Add to your `Packages/manifest.json`:
+```json
+"com.lamhd.thumbnailspreview": "https://github.com/Unity-Base-Project/Thumbnails-Preview.git"
 ```
